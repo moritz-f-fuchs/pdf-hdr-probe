@@ -1,0 +1,1 @@
+Connects to a local unix socket serving invoice PDF endpoints, probes HTTP response headers, and writes plain uncolored NDJSON records.
