@@ -1,0 +1,6 @@
+# moritz-f-fuchs/pdf-hdr-probe
+target/
+coverage/
+.pytest_cache/
+*.swo
+Thumbs.db
